@@ -1,0 +1,44 @@
+site_name: Speech AI from Scratch
+theme:
+  name: material
+  language: en
+  palette:
+    primary: teal
+    accent: deep orange
+  features:
+  - navigation.footer
+  - content.code.copy
+plugins:
+- search
+nav:
+- Start here: index.md
+- The Waveform:
+  - 01 · What does a microphone measure?: 01-waveform.md
+  - 02 · From five seconds to 80,000 values: 02-sampling.md
+  - 03 · Why speech often uses 16 kHz: 03-nyquist.md
+  - 04 · Why the factor of two?: 04-aliasing.md
+- Features:
+  - 05 · Frames, hops and overlap: 05-framing.md
+  - 06 · Why use a 512-point FFT?: 06-fft.md
+  - 07 · Spectrograms, log-Mel and MFCCs: 07-mel.md
+  - 08 · Reproduce the feature shapes: 08-python.md
+- Recognition:
+  - 09 · How a Conformer reads speech: 09-conformer.md
+  - 10 · Two ways to turn vectors into text: 10-ctc-rnnt.md
+- Application:
+  - 11 · What Su-śrotā teaches us: 11-adaptation.md
+  - 12 · From recognition to a voice agent: 12-cost.md
+- Further reading: references.md
+markdown_extensions:
+- admonition
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.arithmatex:
+    generic: true
+- attr_list
+- tables
+extra_javascript:
+- https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+site_url: https://tarun-infiniteloop.github.io/speech-ai-from-scratch/
+repo_url: https://github.com/tarun-infiniteloop/speech-ai-from-scratch
+edit_uri: edit/main/docs/
